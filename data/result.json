@@ -65,9 +65,9 @@
     "change_pct": -2.38
   },
   "usdtwd": {
-    "value": 32.92,
-    "prev": 32.96,
-    "change_pct": -0.14
+    "value": 33.04,
+    "prev": 32.92,
+    "change_pct": 0.37
   },
   "sse": {
     "value": 3618.69,
@@ -91,6 +91,6 @@
   "twse_volume": {
     "value": 8833.7
   },
-  "updated_utc": "2026-12-06 06:32 UTC",
-  "updated_tw": "2026-12-06 14:32 台灣時間"
+  "updated_utc": "2026-12-06 18:35 UTC",
+  "updated_tw": "2026-12-07 02:35 台灣時間"
 }
