@@ -40,9 +40,9 @@
     "change_pct": -1.43
   },
   "copper": {
-    "value": 5.58,
+    "value": 5.66,
     "prev": 5.62,
-    "change_pct": -0.71
+    "change_pct": 0.67
   },
   "jpy": {
     "value": 160.93,
@@ -91,6 +91,6 @@
   "twse_volume": {
     "value": 8833.7
   },
-  "updated_utc": "2026-12-05 18:40 UTC",
-  "updated_tw": "2026-12-06 02:40 台灣時間"
+  "updated_utc": "2026-12-06 06:32 UTC",
+  "updated_tw": "2026-12-06 14:32 台灣時間"
 }
