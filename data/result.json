@@ -1,8 +1,8 @@
 {
   "vix": {
-    "value": 23.25,
-    "prev": 26.23,
-    "change_pct": -11.36
+    "value": 23.59,
+    "prev": 23.25,
+    "change_pct": 1.46
   },
   "sp500": {
     "value": 7066.17,
@@ -30,67 +30,67 @@
     "change_pct": 0.22
   },
   "gold": {
-    "value": 3743.7,
-    "prev": 3745.8,
-    "change_pct": -0.06
+    "value": 3733.5,
+    "prev": 3743.7,
+    "change_pct": -0.27
   },
   "oil": {
-    "value": 77.2,
-    "prev": 81.91,
-    "change_pct": -5.75
+    "value": 77.7,
+    "prev": 77.2,
+    "change_pct": 0.65
   },
   "copper": {
-    "value": 5.46,
-    "prev": 5.47,
-    "change_pct": -0.2
+    "value": 5.39,
+    "prev": 5.39,
+    "change_pct": -0.03
   },
   "jpy": {
-    "value": 161.56,
-    "prev": 161.09,
-    "change_pct": 0.29
+    "value": 161.87,
+    "prev": 161.56,
+    "change_pct": 0.19
   },
   "dxy": {
-    "value": 105.51,
-    "prev": 105.67,
-    "change_pct": -0.15
+    "value": 105.76,
+    "prev": 105.51,
+    "change_pct": 0.23
   },
   "twii": {
-    "value": 36814.39,
-    "prev": 38880.12,
-    "change_pct": -5.31
+    "value": 37028.17,
+    "prev": 36814.39,
+    "change_pct": 0.58
   },
   "tsmc": {
-    "value": 2010.0,
-    "prev": 2110.0,
-    "change_pct": -4.74
+    "value": 2050.0,
+    "prev": 2010.0,
+    "change_pct": 1.99
   },
   "usdtwd": {
     "value": 33.04,
-    "prev": 33.0,
-    "change_pct": 0.11
+    "prev": 33.04,
+    "change_pct": 0.01
   },
   "sse": {
-    "value": 3629.1,
-    "prev": 3652.71,
-    "change_pct": -0.65
+    "value": 3632.58,
+    "prev": 3629.1,
+    "change_pct": 0.1
   },
   "sp500_ma200": 7374.05,
-  "twii_ma20": 39424.29,
-  "tsmc_ma60": 2326.49,
+  "twii_ma20": 39223.7,
+  "tsmc_ma60": 2321.15,
   "fear_greed": {
     "value": null,
     "rating": "N/A"
   },
   "twse_foreign": {
-    "value": -707.5
+    "value": 229.8
   },
   "twse_margin": {
     "value": null,
     "change_pct": null
   },
   "twse_volume": {
-    "value": 6196.8
+    "value": 6390.8
   },
-  "updated_utc": "2026-12-13 12:22 UTC",
-  "updated_tw": "2026-12-13 20:22 台灣時間"
+  "updated_utc": "2026-12-14 13:06 UTC",
+  "updated_tw": "2026-12-14 21:06 台灣時間"
 }
