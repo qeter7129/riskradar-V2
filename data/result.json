@@ -1,18 +1,18 @@
 {
   "vix": {
-    "value": 18.61,
+    "value": 17.39,
     "prev": 20.38,
-    "change_pct": -8.68
+    "change_pct": -14.67
   },
   "sp500": {
-    "value": 7280.66,
+    "value": 7301.33,
     "prev": 7196.6,
-    "change_pct": 1.17
+    "change_pct": 1.46
   },
   "sox": {
-    "value": 10016.51,
+    "value": 10194.41,
     "prev": 10180.03,
-    "change_pct": -1.61
+    "change_pct": 0.14
   },
   "us3m": {
     "value": 4.29,
@@ -20,63 +20,63 @@
     "change_pct": 0.23
   },
   "us10y": {
-    "value": 4.99,
+    "value": 4.98,
     "prev": 4.97,
-    "change_pct": 0.36
+    "change_pct": 0.16
   },
   "hyg": {
-    "value": 76.07,
-    "prev": 76.26,
-    "change_pct": -0.24
+    "value": 76.04,
+    "prev": 75.84,
+    "change_pct": 0.27
   },
   "gold": {
-    "value": 3652.5,
+    "value": 3675.1,
     "prev": 3734.6,
-    "change_pct": -2.2
+    "change_pct": -1.59
   },
   "oil": {
-    "value": 81.1,
+    "value": 81.05,
     "prev": 81.51,
-    "change_pct": -0.5
+    "change_pct": -0.56
   },
   "copper": {
-    "value": 5.44,
+    "value": 5.47,
     "prev": 5.41,
-    "change_pct": 0.53
+    "change_pct": 1.02
   },
   "jpy": {
-    "value": 161.69,
+    "value": 161.5,
     "prev": 162.14,
-    "change_pct": -0.28
+    "change_pct": -0.4
   },
   "dxy": {
-    "value": 106.38,
+    "value": 106.44,
     "prev": 106.05,
-    "change_pct": 0.31
+    "change_pct": 0.37
   },
   "twii": {
-    "value": 38267.23,
-    "prev": 36866.52,
-    "change_pct": 3.8
+    "value": 38437.38,
+    "prev": 38267.23,
+    "change_pct": 0.44
   },
   "tsmc": {
-    "value": 2090.0,
-    "prev": 2020.0,
-    "change_pct": 3.47
+    "value": 2125.0,
+    "prev": 2090.0,
+    "change_pct": 1.67
   },
   "usdtwd": {
-    "value": 33.08,
-    "prev": 33.07,
-    "change_pct": 0.03
+    "value": 33.07,
+    "prev": 33.1,
+    "change_pct": -0.08
   },
   "sse": {
-    "value": 3616.04,
-    "prev": 3622.14,
-    "change_pct": -0.17
+    "value": 3619.74,
+    "prev": 3616.04,
+    "change_pct": 0.1
   },
-  "sp500_ma200": 7379.31,
-  "twii_ma20": 38849.79,
-  "tsmc_ma60": 2302.3,
+  "sp500_ma200": 7379.41,
+  "twii_ma20": 38970.0,
+  "tsmc_ma60": 2296.52,
   "fear_greed": {
     "value": null,
     "rating": "N/A"
@@ -91,6 +91,6 @@
   "twse_volume": {
     "value": 10597.0
   },
-  "updated_utc": "2026-12-18 16:06 UTC",
-  "updated_tw": "2026-12-19 00:06 台灣時間"
+  "updated_utc": "2026-12-19 04:27 UTC",
+  "updated_tw": "2026-12-19 12:27 台灣時間"
 }
