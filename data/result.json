@@ -30,19 +30,19 @@
     "change_pct": 0.27
   },
   "gold": {
-    "value": 3675.1,
+    "value": 3677.9,
     "prev": 3734.6,
-    "change_pct": -1.59
+    "change_pct": -1.52
   },
   "oil": {
-    "value": 81.05,
+    "value": 81.25,
     "prev": 81.51,
-    "change_pct": -0.56
+    "change_pct": -0.32
   },
   "copper": {
-    "value": 5.47,
+    "value": 5.38,
     "prev": 5.41,
-    "change_pct": 1.02
+    "change_pct": -0.53
   },
   "jpy": {
     "value": 161.5,
@@ -50,9 +50,9 @@
     "change_pct": -0.4
   },
   "dxy": {
-    "value": 106.44,
+    "value": 106.29,
     "prev": 106.05,
-    "change_pct": 0.37
+    "change_pct": 0.23
   },
   "twii": {
     "value": 38437.38,
@@ -91,6 +91,6 @@
   "twse_volume": {
     "value": 10597.0
   },
-  "updated_utc": "2026-12-19 04:27 UTC",
-  "updated_tw": "2026-12-19 12:27 台灣時間"
+  "updated_utc": "2026-12-19 15:24 UTC",
+  "updated_tw": "2026-12-19 23:24 台灣時間"
 }
