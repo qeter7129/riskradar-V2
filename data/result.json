@@ -45,9 +45,9 @@
     "change_pct": 0.81
   },
   "jpy": {
-    "value": 161.89,
+    "value": 161.8,
     "prev": 161.81,
-    "change_pct": 0.05
+    "change_pct": -0.01
   },
   "dxy": {
     "value": 106.06,
@@ -67,12 +67,12 @@
   "usdtwd": {
     "value": 32.98,
     "prev": 33.05,
-    "change_pct": -0.22
+    "change_pct": -0.21
   },
   "sse": {
-    "value": 3568.51,
-    "prev": 3583.72,
-    "change_pct": -0.42
+    "value": 3583.72,
+    "prev": 3578.63,
+    "change_pct": 0.14
   },
   "sp500_ma200": 7391.33,
   "twii_ma20": 38930.89,
@@ -91,6 +91,6 @@
   "twse_volume": {
     "value": 5882.9
   },
-  "updated_utc": "2026-12-25 05:07 UTC",
-  "updated_tw": "2026-12-25 13:07 台灣時間"
+  "updated_utc": "2026-12-25 17:07 UTC",
+  "updated_tw": "2026-12-26 01:07 台灣時間"
 }
