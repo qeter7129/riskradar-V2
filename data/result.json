@@ -45,9 +45,9 @@
     "change_pct": 10.11
   },
   "jpy": {
-    "value": 162.55,
-    "prev": 162.43,
-    "change_pct": 0.08
+    "value": 162.43,
+    "prev": 162.74,
+    "change_pct": -0.19
   },
   "dxy": {
     "value": 107.44,
@@ -91,6 +91,6 @@
   "twse_volume": {
     "value": 5500.6
   },
-  "updated_utc": "2027-01-01 17:58 UTC",
-  "updated_tw": "2027-01-02 01:58 台灣時間"
+  "updated_utc": "2027-01-02 05:23 UTC",
+  "updated_tw": "2027-01-02 13:23 台灣時間"
 }
